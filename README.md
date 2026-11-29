@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-**1,867 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**1,860 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -11,17 +11,17 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 410 | 57 |
+| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 406 | 57 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 552 | 60 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 470 | 58 |
-| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 198 | 39 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 469 | 58 |
+| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 197 | 39 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 140 | 16 |
 
 Building something? Every role here is in [listings.json](listings.json), rewritten every 2 hours. Use it freely, with a link back to [coawp.com](https://coawp.com).
 
 ## All roles
 
-<sub>1,867 open roles, newest first</sub>
+<sub>1,860 open roles, newest first</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -857,8 +857,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Aecon** | Assistant Coordinator – Reporting, Co-op | Hamilton, ON | Winter 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/7d344522-f736-4afb-8b35-e4f812567797?from=github-all) |
 | **Arlo Technologies** | Firmware Developer, Co-op | Richmond, BC | 8 months | Nov 2 | [Apply ↗](https://coawp.com/go/36740ba5-187d-4039-a34e-38aed6c8def2?from=github-all) |
 | ↳ | Hardware Engineer, Co-op | Richmond, BC | 8 months | Nov 2 | [Apply ↗](https://coawp.com/go/c7873bfb-46b8-43a2-9002-2abb53dc5f7d?from=github-all) |
-| **Botpress** | Software Developer, Intern | Montréal, QC | Winter 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/545bc7e5-6b6a-4e63-b894-493c0a4abb09?from=github-all) |
-| ↳ | Software Development, Intern | Montréal, QC | Winter 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/bc51ff7a-a254-495f-a1c5-60a27832f2a7?from=github-all) |
 | **Ciena** | Hardware Engineering, Co-op | Ottawa, ON | Winter 2027<br><sub>4 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/ce72a070-ceb2-4825-9fa5-85573373f0a4?from=github-all) |
 | ↳ | Software Developer, Co-op | Québec, QC<br>Canada | Winter 2027<br><sub>4 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/183d5dca-b508-4ab1-8d21-1cf01c83661c?from=github-all) |
 | **Desjardins** | Agricultural Account Director, Intern<br><sub>Requires French</sub> | Montréal, QC<br>Trois-Rivières, QC<br><sub>+1 more</sub> | — | Nov 2 | [Apply ↗](https://coawp.com/go/fcb8d0e7-4949-49ea-a68d-75e64696d8e0?from=github-all) |
@@ -943,7 +941,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Procurement, Intern<br><sub>Requires French</sub> | Pointe-Claire, QC | — | Oct 29 | [Apply ↗](https://coawp.com/go/f380a304-2eb5-42b7-b0b9-45ccec93c27f?from=github-all) |
 | **Domtar** | Daily Cleaner, Student | Quebec | — | Oct 29 | [Apply ↗](https://coawp.com/go/f7d8e428-0708-4a18-9493-245a208b3694?from=github-all) |
 | **Accenture** | Entry Level Technology Development Program – Summer Analyst<br><sub>Requires French</sub> | Toronto, ON<br>Ottawa, ON<br><sub>+4 more</sub> | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/a6ecbfad-dea9-4845-86f1-36512e7b15b8?from=github-all) |
-| **AltaLink** | Project Support, Co-op | Calgary, AB | Fall 2027<br><sub>12 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/203e25e5-ad80-481c-abad-7d0597d72928?from=github-all) |
 | **BASF** | Agronomic Excellence Summer Associate | Winnipeg, MB | Summer 2027<br><sub>4 or 6 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/0838f561-5db3-48da-8fce-383d50280a10?from=github-all) |
 | **Bombardier** | Government and Industry Affairs, Intern | Mississauga, ON | Winter 2027<br><sub>12 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/dd4634a1-0db7-4db7-9e1a-51d75610d160?from=github-all) |
 | ↳ | HR Business Partner Support and Data Analytics, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>12 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/f8c9c25c-34f6-4d0d-9d36-00a46c282f66?from=github-all) |
@@ -1315,7 +1312,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Software Engineering, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/ff7c05f1-7a4c-4071-887a-288127c6b469?from=github-all) |
 | **Nutrien** | Environmental Engineer, Co-op | Saskatchewan | Summer 2027<br><sub>16 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/1067daf8-b948-4e89-9858-c6a304a281d7?from=github-all) |
 | ↳ | Environmental Engineering, Co-op | Saskatchewan | Summer 2027<br><sub>16 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/7b04fe84-fce0-456c-87c0-7cf0a8317b13?from=github-all) |
-| **Semios** | Revenue Enablement, Co-op | Vancouver, BC | Winter 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/6aa2df29-e94c-47fd-85d6-fa0ce670e172?from=github-all) |
 | **Astera Labs** | Firmware Engineer, Co-op | Canada | — | Oct 13 | [Apply ↗](https://coawp.com/go/1a5703e2-1d48-4032-bc76-a43d8d29d5bb?from=github-all) |
 | ↳ | Firmware Engineer, Co-op | Vancouver, BC | — | Oct 13 | [Apply ↗](https://coawp.com/go/52e0fd2e-6ce1-427d-9852-99d38dcdb2ff?from=github-all) |
 | ↳ | Firmware Engineer, Co-op | Vancouver, BC | — | Oct 13 | [Apply ↗](https://coawp.com/go/262a8a1b-16b9-4c17-a3d7-2faf8dfdcc0a?from=github-all) |
@@ -1468,7 +1464,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Mine/​Geological/​Environmental Engineering Opportunities, Co-op | Saskatoon, SK | Spring 2027<br><sub>16 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/a514cf00-5c94-43a1-b6eb-181d88fd0d5e?from=github-all) |
 | ↳ | Process/​Chemical Engineering, Co-op | Saskatoon, SK | Spring 2027<br><sub>16 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/a753ad9f-0b07-4ba3-a9a2-dd734a8eefe9?from=github-all) |
 | ↳ | Procurement, Co-op | Saskatchewan | Summer 2027<br><sub>16 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/35a93eee-7c46-46f7-92e6-6d1226c4a271?from=github-all) |
-| **Semios** | Software Developer, Co-op | Vancouver, BC | Winter 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/c6e0e0b6-f9df-4688-98c9-c11e8af6e19d?from=github-all) |
 | **WhiteWater West** | Civil-Structural Engineering, Intern | Richmond, BC | Winter 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/100389d3-afd0-401f-ade9-864dac721f58?from=github-all) |
 | ↳ | Mechanical Engineering, Intern | Richmond, BC | Winter 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/678bb6ac-d5d6-4d84-b28c-0f0d51f92e02?from=github-all) |
 | **Moment Energy** | Electrical Engineering, Co-op | Surrey, BC | Winter 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/574063f4-7b48-485f-94c5-c628fef6fe60?from=github-all) |
@@ -1692,7 +1687,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Nuclear Promise X** | Software Developer, Co-op | Ontario<br><sub>Remote</sub> | Winter 2027<br><sub>4 months</sub> | Sep 17 | [Apply ↗](https://coawp.com/go/05792aa5-5636-42f3-947a-b264662b98a3?from=github-all) |
 | **McElhanney** | Geomatics, Intern | Edmonton, AB | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/886fd099-bb04-4217-a689-02878ed10fea?from=github-all) |
 | **Acciona** | Engineering, Co-op | Ontario | — | Sep 16 | [Apply ↗](https://coawp.com/go/9d436490-abb1-47ad-b9fe-b0fd12f1597c?from=github-all) |
-| **Genetec** | Applications, Intern | Montréal, QC | Winter 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/78980545-7fe7-422e-9577-ca9248bc6ac9?from=github-all) |
 | **Qualcomm** | Firmware/​Embedded Software Engineering, Intern | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Sep 16 | [Apply ↗](https://coawp.com/go/0f332024-14eb-43e9-84a1-1b03d9cdb8ef?from=github-all) |
 | ↳ | Low Power AI Software Development, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Sep 16 | [Apply ↗](https://coawp.com/go/fdb592af-4b47-4695-a7ea-22f0c90087c7?from=github-all) |
 | ↳ | Machine Learning Compiler & Performance Engineering, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Sep 16 | [Apply ↗](https://coawp.com/go/aaf73776-3b2d-4abf-95f6-1de2c1092e22?from=github-all) |
@@ -1715,7 +1709,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **DoorDash** | Software Engineer, Intern | Toronto, ON | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/4983894b-6a8a-42d7-b063-d0fadeabd202?from=github-all) |
 | **Elk Valley Resources** | Mining Engineering, Co-op | Sparwood, BC | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/12380673-361c-4a26-995c-4075a1f208c5?from=github-all) |
 | **NovAtel (Hexagon)** | HR Talent Acquisition, Intern | Calgary, AB | Summer 2027<br><sub>12 months</sub> | Sep 14 | [Apply ↗](https://coawp.com/go/75a67d20-228c-4652-a4ee-3666e3c62965?from=github-all) |
-| **NFI Group** | Accounting, Intern | Winnipeg, MB | 4 months | Sep 13 | [Apply ↗](https://coawp.com/go/f424ca5d-7f43-4bb6-bb60-7ca79ce82f6a?from=github-all) |
 | **Perseus Group (Constellation Software)** | Software Developer, Intern | Markham, ON<br>Canada | — | Sep 13 | [Apply ↗](https://coawp.com/go/8a7d5e0a-f98d-4075-9f52-ab0cd59ac5d1?from=github-all) |
 | **Walmart** | Pharmacy, Intern | Temiskaming Shores, ON<br>Kapuskasing, ON<br><sub>+4 more</sub> | — | Sep 11 | [Apply ↗](https://coawp.com/go/3aa3def8-caf9-4d0b-889e-28ec50717f86?from=github-all) |
 | **Lyft** | Software Engineer – Machine Learning, Intern | Toronto, ON | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/cf433417-e3b1-40b4-b0f6-30dbc3fb5a60?from=github-all) |
