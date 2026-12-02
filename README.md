@@ -11,7 +11,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 411 | 80 |
+| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 411 | 81 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 538 | 67 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 494 | 109 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 201 | 45 |
@@ -41,6 +41,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Junior Copywriter, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a6fcf8cf-110c-4af3-a964-80c7ad7a1517?from=github-all) |
 | ↳ | Junior Art Director, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/c15f78d6-9881-4e6f-8d13-1b92de5705c1?from=github-all) |
 | ↳ | Junior Designer, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/eb96d72e-9771-49e3-8c23-899cd18fba61?from=github-all) |
+| **Aecon** | Assistant Coordinator – Reporting, Co-op | Hamilton, ON | Winter 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/7d344522-f736-4afb-8b35-e4f812567797?from=github-all) |
 | **HH Angus & Associates** | Marketing & Graphic Design, Co-op | Toronto, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/9d110aa0-d53c-4f7c-ac2d-b5aa70fbebe9?from=github-all) |
 | **Ford** | Employee Relations: Training & Development, Intern | Oakville, ON | Winter 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/f1ca2da8-8ea6-4e04-b619-929e3c842b56?from=github-all) |
 | **Federated Co-op Retail** | Gas Bar Attendant, Student | Estevan, SK | — | Dec 1 | [Apply ↗](https://coawp.com/go/38dbe25d-9d22-44b3-9fc1-2e2f49574322?from=github-all) |
@@ -1017,7 +1018,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Club Placement – Performance Coaching, Intern | Burlington, ON | — | Nov 3 | [Apply ↗](https://coawp.com/go/1c8a4bbb-1045-46f2-ac81-54aab13d1633?from=github-all) |
 | ↳ | Club Placement – Performance Coaching, Intern | Mississauga, ON | — | Nov 3 | [Apply ↗](https://coawp.com/go/664fcce7-7475-4c7b-b6fe-486375c7646f?from=github-all) |
 | ↳ | Club Placement – Performance Coaching, Intern | Waterloo, ON | — | Nov 3 | [Apply ↗](https://coawp.com/go/0724e61b-5c23-4256-94a0-ad82145d080b?from=github-all) |
-| **Aecon** | Assistant Coordinator – Reporting, Co-op | Hamilton, ON | Winter 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/7d344522-f736-4afb-8b35-e4f812567797?from=github-all) |
 | **Arlo Technologies** | Firmware Developer, Co-op | Richmond, BC | 8 months | Nov 2 | [Apply ↗](https://coawp.com/go/36740ba5-187d-4039-a34e-38aed6c8def2?from=github-all) |
 | ↳ | Hardware Engineer, Co-op | Richmond, BC | 8 months | Nov 2 | [Apply ↗](https://coawp.com/go/c7873bfb-46b8-43a2-9002-2abb53dc5f7d?from=github-all) |
 | **Ciena** | Hardware Engineering, Co-op | Ottawa, ON | Winter 2027<br><sub>4 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/ce72a070-ceb2-4825-9fa5-85573373f0a4?from=github-all) |
