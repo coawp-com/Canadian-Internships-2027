@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-**1,864 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**1,866 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -11,7 +11,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 410 | 77 |
+| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 412 | 79 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 532 | 61 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 487 | 100 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 203 | 45 |
@@ -21,7 +21,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>1,864 open roles, newest first</sub>
+<sub>1,866 open roles, newest first</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -89,6 +89,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Operations Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/d0db4538-227d-45af-acc6-c809ca369d65?from=github-all) |
 | **Cintas** | Intern | Montréal, QC | — | Nov 30 | [Apply ↗](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-all) |
 | ↳ | Stagiaire | Montréal, QC | — | Nov 30 | [Apply ↗](https://coawp.com/go/f2b37956-e133-485c-be79-9f30c5ab2217?from=github-all) |
+| **Cisco** | Software Developer QA, Co-op | Montréal, QC<br>Kanata, ON<br><sub>Hybrid, +1 more</sub> | — | Nov 30 | [Apply ↗](https://coawp.com/go/57c3be81-654c-40d0-be64-b493dc86bb71?from=github-all) |
 | **Citi** | Summer Analyst – Investment Banking | Toronto, ON | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/96d79891-02d0-4e98-a709-5542c0259e24?from=github-all) |
 | **Danaher (Cytiva, Precision NanoSystems)** | R&D Formulation, Co-op | Vancouver, BC | — | Nov 30 | [Apply ↗](https://coawp.com/go/3515a25c-5adb-4f77-a1a3-614d4d79e4c3?from=github-all) |
 | **FTI Consulting** | Construction Projects & Assets, Intern | Montréal, QC | Winter 2027<br><sub>5 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/479bd8e0-ff27-42df-b362-ca400dffa802?from=github-all) |
@@ -98,6 +99,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Medtronic** | Customer Analytics & Digital Demand Generation, Intern | Brampton, ON | — | Nov 30 | [Apply ↗](https://coawp.com/go/f61c5c4a-d0ea-4a75-bcc9-c27fde678385?from=github-all) |
 | **Michelin** | Summer Student, Intern | Canada | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/95ef5f78-a8ce-4fab-a1e1-a3e348e81ed4?from=github-all) |
 | **NVIDIA** | Deep Learning Applied Research, Intern | Toronto, ON | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/52352e2d-9610-4417-b986-b42c56241529?from=github-all) |
+| ↳ | Deep Learning Software Engineering, Intern | Toronto, ON<br>Canada | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/088991de-6528-4648-a103-be3c431d02f8?from=github-all) |
 | **OLG** | Data & Analytics, Intern | Toronto, ON<br>Sault Ste. Marie, ON | Winter 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/85ca4b50-3bcb-465a-a307-32a62a60e424?from=github-all) |
 | ↳ | Strategy & Project Management – Safer Gambling, Intern | Toronto, ON<br>Sault Ste. Marie, ON | Winter 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/febff995-a2f6-4bd5-981e-5bdf5cfea331?from=github-all) |
 | **Orla Mining** | Stope School, Intern | Ontario | 3 months | Nov 30 | [Apply ↗](https://coawp.com/go/1afa793b-49f0-41ac-8a54-d233df55e958?from=github-all) |
