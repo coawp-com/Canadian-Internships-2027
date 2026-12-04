@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-**1,569 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**1,561 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -11,10 +11,10 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 342 | 53 |
-| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 463 | 64 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 426 | 92 |
-| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 158 | 24 |
+| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 339 | 50 |
+| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 462 | 63 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 424 | 90 |
+| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 157 | 23 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 85 | 18 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>1,569 open roles, newest first</sub>
+<sub>1,561 open roles, newest first</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -169,13 +169,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Canola Seed Production Summer Associate | Lethbridge, AB | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a07c84f5-f810-4f52-8e62-af25bc8d68f7?from=github-all) |
 | **BMO** | Investment Banking Analyst – Capital Markets, Intern | Calgary, AB | Summer 2028<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/95bcb5bd-8faa-4028-9cd0-5df4a76ffdf5?from=github-all) |
 | **Boeing** | Engineering, Intern | Ottawa, ON<br>Petawawa, ON<br><sub>+3 more</sub> | Summer 2027<br><sub>8 or 16 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/54f81174-9e38-477a-8cd2-c82b74dfe5dc?from=github-all) |
-| **Bruce Power** | Business and Finance Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/355ea4d7-3a99-45b9-ad00-2136387bfc4b?from=github-all) |
-| ↳ | Communications Development, Intern | Canada | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/50498ddd-2588-4e03-b78e-a36ac52f7fd5?from=github-all) |
-| ↳ | Data Analytics Development, Intern | Canada | — | Nov 30 | [Apply ↗](https://coawp.com/go/4a5fc375-455c-41ee-a0f0-641d033d8151?from=github-all) |
-| ↳ | Engineering Development, Intern | Canada | Summer 2027<br><sub>4 or 8 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5ce97d01-59d0-42e5-8898-f92e7b01714d?from=github-all) |
-| ↳ | GIS Development, Intern | Canada | Summer 2027<br><sub>4 or 8 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/2f72c003-c1af-44f2-8505-d0943b8e905d?from=github-all) |
-| ↳ | Information Technology Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/86f25ee8-2554-4130-a07b-d322be7a9f98?from=github-all) |
-| ↳ | Operations Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/d0db4538-227d-45af-acc6-c809ca369d65?from=github-all) |
 | **Cintas** | Intern | Montréal, QC | — | Nov 30 | [Apply ↗](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-all) |
 | ↳ | Stagiaire | Montréal, QC | — | Nov 30 | [Apply ↗](https://coawp.com/go/f2b37956-e133-485c-be79-9f30c5ab2217?from=github-all) |
 | **Cisco** | Software Developer QA, Co-op | Montréal, QC<br>Kanata, ON<br><sub>Hybrid, +1 more</sub> | — | Nov 30 | [Apply ↗](https://coawp.com/go/57c3be81-654c-40d0-be64-b493dc86bb71?from=github-all) |
@@ -429,7 +422,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Project Engineering, Co-op | Saskatoon, SK | Winter 2027<br><sub>8 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/f23f1b16-e357-457d-8159-2d5d177ccc28?from=github-all) |
 | **OLG** | Customer Care Optimization, Student | Sault Ste. Marie, ON | Winter 2027<br><sub>4 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/07945dc9-a4ba-42bf-9c13-6a2f1ae023d1?from=github-all) |
 | ↳ | Workforce Management Process Documentation Analyst, Student | Sault Ste. Marie, ON | Winter 2027<br><sub>4 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/32007d4b-356d-46b6-80ba-a81309f7e9e5?from=github-all) |
-| **Ontario Teachers'** | Government & Public Affairs, Intern | Toronto, ON | Winter 2027<br><sub>18 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/fc949961-593a-4689-867d-a739fa63a430?from=github-all) |
 | **PCL Construction** | Engineering, Intern | St. John's, NL | Winter 2027<br><sub>4 or 8 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/c9013e55-fdd7-410f-b04f-34354535a618?from=github-all) |
 | ↳ | Engineering, Intern | North Vancouver, BC | Winter 2027<br><sub>8 or 12 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/81926a2a-d80a-4edc-b975-537a61e3c59a?from=github-all) |
 | **RBC** | Global Credit Summer Analyst – Capital Markets | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/02bd68a1-19c2-4d29-8b1f-ce707ddc3222?from=github-all) |
