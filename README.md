@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-**1,533 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**1,529 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -12,8 +12,8 @@ If this list helps, star it so you can find it again and other students can find
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 342 | 60 |
-| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 450 | 65 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 413 | 94 |
+| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 449 | 64 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 412 | 93 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 150 | 23 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 84 | 20 |
 
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>1,533 open roles, newest first</sub>
+<sub>1,529 open roles, newest first</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -64,7 +64,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **RBC** | Technology & Operations – Business Support, Co-op | Toronto, ON<br>Vancouver, BC | Winter 2027<br><sub>8 or 12 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/59dafc31-1bdd-4faf-bb96-c979fa950b8a?from=github-all) |
 | **Scotiabank** | Trade Floor Technology Consultant, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/c0199bed-41ca-48eb-a4a1-d60fc0bb8925?from=github-all) |
 | ↳ | Trade Floor Technology Consultant, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/192fe287-51a9-4171-84d2-95a3ffe22e50?from=github-all) |
-| **Town of Ajax** | Summer Student – Environmental Services | Canada | 4 months | Dec 3 | [Apply ↗](https://coawp.com/go/f0193143-bf94-4c6c-b477-22417d71a103?from=github-all) |
 | **Stantec** | Archaeology – Environmental Services, Co-op | Whitehorse, YT | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/ea6673d3-5f73-419e-8b18-379992a8382d?from=github-all) |
 | ↳ | Surface Water Resources – Environmental Services, Co-op | Whitehorse, YT | Summer 2027<br><sub>4 or 8 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/bab37096-dc54-47b7-b9e1-04820625b77c?from=github-all) |
 | **KPMG** | Consultant, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/9a35de68-a710-4481-a895-fec43352e298?from=github-all) |
@@ -120,7 +119,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Fleetway** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/daf7438f-770d-4c19-b095-f1799f7c7f9f?from=github-all) |
 | **J.D. Irving** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/420c8461-a2db-4f3f-a902-8a721e7fd578?from=github-all) |
 | **Stantec** | Architecture – Buildings, Intern | Whitehorse, YT | Summer 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/9c9f5dcc-f9cc-4bb7-af76-ee1044abfceb?from=github-all) |
-| **WSP** | Electrical Engineering, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/2b8c5d0f-a14d-4073-92d8-98a0ca7c3883?from=github-all) |
 | **Wayve** | FORGE, Intern | Vancouver, BC<br><sub>Remote</sub> | 4, 5 or 6 months | Dec 2 | [Apply ↗](https://coawp.com/go/cf45e2b8-a67d-4925-90f6-7be4ee34366a?from=github-all) |
 | **Edmonton International Airport** | Geospatial Data, Intern | Alberta | 4 months | Dec 2 | [Apply ↗](https://coawp.com/go/fa615687-7151-4144-9d4c-118d38b6f6a6?from=github-all) |
 | **Analysis Group** | Data Science, Intern | Montréal, QC | — | Dec 2 | [Apply ↗](https://coawp.com/go/90967df8-8085-41dc-a5ce-8fcb760c7310?from=github-all) |
@@ -1026,8 +1024,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Agronomist, Intern | Meadow Lake, SK | — | Oct 23 | [Apply ↗](https://coawp.com/go/2b168697-d7d8-4795-af8d-514d60921afa?from=github-all) |
 | ↳ | Agronomist, Intern | Pincher Creek, AB | — | Oct 23 | [Apply ↗](https://coawp.com/go/fd1bd5b2-4f45-4aca-a9f5-f2afaf240ba2?from=github-all) |
 | ↳ | Agronomist, Intern | Saskatchewan | — | Oct 23 | [Apply ↗](https://coawp.com/go/e66f3775-aaf5-413c-968d-9c2cda8fb947?from=github-all) |
-| **ACCES Employment** | Integrated Employment Services, Intern | Brampton, ON | Winter 2027<br><sub>4 months</sub> | Oct 23 | [Apply ↗](https://coawp.com/go/76b0f02a-03fe-4836-ab30-658fa83eb105?from=github-all) |
-| ↳ | Integrated Employment Services, Intern | Mississauga, ON | Winter 2027<br><sub>4 months</sub> | Oct 23 | [Apply ↗](https://coawp.com/go/2545feb1-108c-4e4b-a931-3e5f189ad336?from=github-all) |
 | **ERCO Worldwide** | Electrical Engineering, Co-op | Mississauga, ON | Summer 2027<br><sub>8 months</sub> | Oct 23 | [Apply ↗](https://coawp.com/go/35165e6f-11a9-4c5f-9959-cf18dc1a257c?from=github-all) |
 | **HarperCollins Canada** | Marketing (Trade), Intern | Toronto, ON | 12 months | Oct 23 | [Apply ↗](https://coawp.com/go/6cfb84e9-c66e-407c-9842-9bdd7b2ebe5a?from=github-all) |
 | **Kinaxis** | Full Stack Developer (C#), Intern | Ottawa, ON | Winter 2027<br><sub>8 or 12 months</sub> | Oct 23 | [Apply ↗](https://coawp.com/go/48ec87d8-97a2-41ec-bdaf-f3600183c02a?from=github-all) |
