@@ -7,7 +7,7 @@
 If this list helps, star it so you can find it again and other students can find it too.
 
 > [!TIP]
-> Find yours faster on **[coawp.com](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning.
+> Find yours faster on **[coawp.com](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning. Or **[add coawp to Claude](https://coawp.com/claude?from=github-all)** and it can check for new roles that fit you every morning.
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
