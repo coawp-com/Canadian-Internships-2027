@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 316 | 54 |
-| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 415 | 49 |
+| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 415 | 50 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 407 | 75 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 191 | 52 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 124 | 19 |
@@ -27,6 +27,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Aecon** | Engineering, Co-op | Calgary, AB | 8 months | Dec 16 | [Apply ↗](https://coawp.com/go/dac9955e-910c-4b41-a8de-e9931b98052e?from=github-all) |
 | **BGIS** | Power Engineer 4th Class, Intern | Edmonton, AB<br>Calgary, AB<br><sub>+1 more</sub> | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/b33f091c-067a-491e-a042-6493eb43b724?from=github-all) |
 | ↳ | Mailroom and Facilities, Intern | Markham, ON | — | Dec 16 | [Apply ↗](https://coawp.com/go/6fa2655b-dae9-49e4-9c41-785830bedeb2?from=github-all) |
 | ↳ | Health Safety and Environment, Intern | Markham, ON<br>Toronto, ON | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/764a4f63-a081-4773-9226-a19413624a37?from=github-all) |
@@ -943,7 +944,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Canadian Natural Resources** | GHG & Air Regulatory, Intern | Calgary, AB | Fall 2027<br><sub>12 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/de2a6a7f-6ca3-41c4-b82a-aa6eaceb651e?from=github-all) |
 | **ERCO Worldwide** | Tax Analyst, Intern | Mississauga, ON | Summer 2027<br><sub>4 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/25973e22-b268-40a1-85d5-3a263b786fc0?from=github-all) |
 | **Humber River Health** | Student Nurse Extern – Endoscopy | Ontario | Winter 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/0202ddcc-939f-4014-901a-0028b01b7a37?from=github-all) |
-| **Aecon** | Engineering, Co-op | Calgary, AB | 8 months | Nov 17 | [Apply ↗](https://coawp.com/go/dac9955e-910c-4b41-a8de-e9931b98052e?from=github-all) |
 | **Choices Market** | Dairy Lead Hand, Intern | Vancouver, BC | — | Nov 17 | [Apply ↗](https://coawp.com/go/7c6f2470-ea5b-4d21-bc80-8fd270033ae0?from=github-all) |
 | ↳ | Wellness Consultant, Intern | Vancouver, BC | — | Nov 17 | [Apply ↗](https://coawp.com/go/d20f27f0-cec4-4f36-b0ce-e62e756eb111?from=github-all) |
 | **Halton Region** | Road Ops & Maintenance, Co-op | Oakville, ON | Summer 2027<br><sub>12 months</sub> | Nov 17 | [Apply ↗](https://coawp.com/go/bf0a1047-55ca-4615-8a79-9f10382dbc20?from=github-all) |
