@@ -59,7 +59,8 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **City of Ottawa** | Engineering Assistant – Transit, Co-op | Ottawa, ON | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/448b9d00-2bc3-40a4-b47e-b11e61e3d278?from=github-all) |
 | ↳ | Engineering Assistant, Co-op | Ottawa, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/49e33a3f-7508-4438-a71e-3259abd8bc0b?from=github-all) |
 | **Colas Canada** | Environment, Intern | Lévis, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/6f6ac71e-f6d6-4562-a730-d6777582a56d?from=github-all) |
-| **County of Essex** | Human Resources Summer Student | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/29c45e94-a412-445f-b5d4-53795a3f0c50?from=github-all) |
+| **County of Essex** | Emergency Measures, Intern | Essex, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/d39bf3d3-a473-41ca-8686-464a1c1ec8dc?from=github-all) |
+| ↳ | Human Resources Summer Student | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/29c45e94-a412-445f-b5d4-53795a3f0c50?from=github-all) |
 | ↳ | Maintenance Summer Student | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/e820230e-7d98-4ba2-b9de-404b3e738bc6?from=github-all) |
 | ↳ | Records Management, Intern | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/651739f1-f3b8-4f95-8dca-42c32a896c32?from=github-all) |
 | ↳ | Summer Student – Community Services | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/a96689a3-c248-4f42-84fc-c0ed8e3836ad?from=github-all) |
@@ -93,7 +94,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Field Operations – Pipeline & Carbon, Intern | Fort Saskatchewan, AB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/5768fd50-d600-43b6-867c-72b912216d6a?from=github-all) |
 | ↳ | Information Technology (IT), Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/caa32c07-892f-493d-960a-74bc0a270379?from=github-all) |
 | ↳ | Instrumentation Tech – Pipeline, Intern | Fort Saskatchewan, AB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/ca6dd741-c751-4d06-90eb-0ec720040116?from=github-all) |
-| ↳ | Law, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/ee61cda8-eb6e-421e-b8fa-1819f279cbb3?from=github-all) |
 | ↳ | Operations Engineering – Carbon, Intern | Calgary, AB | Summer 2027<br><sub>8 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/98322f31-26bb-426e-ad03-4eab2a969dfb?from=github-all) |
 | ↳ | Relief Operator – NGL, Intern | Fort Saskatchewan, AB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/f7ddc308-4d54-491d-8e02-0ba1c21d7758?from=github-all) |
 | ↳ | Warehouse & Field Administration Support, Intern | Fort Saskatchewan, AB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/33170e76-e098-49ea-ac9a-f50523f3816c?from=github-all) |
