@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-**1,647 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**1,645 open internships, co-ops and student jobs** across Canada, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,15 +15,15 @@ If this list helps, star it so you can find it again and other students can find
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 322 | 45 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 448 | 84 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 436 | 92 |
-| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 196 | 29 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 435 | 92 |
+| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 195 | 29 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 137 | 29 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,025 of 1,647</sub>
+<sub>The newest 1,025 of 1,645</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -638,7 +638,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Marketing & Communications Assistant, Intern | Mississauga, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/47bc0cef-9b6d-4f4a-80ca-78efe318dccb?from=github-all) |
 | **EllisDon** | Part-Time Administrative, Student | Victoria, BC | 4 months | Dec 7 | [Apply ↗](https://coawp.com/go/5d28fae4-85c5-4a5c-b4eb-821db00a2492?from=github-all) |
 | **Stantec** | Mechanical Engineering, Co-op | Toronto, ON<br>Markham, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/f436c20e-80aa-4603-b679-095c924bb4d3?from=github-all) |
-| **EMCO Corporation** | AP Analyst, Co-op | London, ON | Winter 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/5ef9e98a-60c3-453b-b551-51238ac8a3fc?from=github-all) |
 | **StandardAero** | Talent Acquisition (HR), Intern | Winnipeg, MB | Winter 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/92184a41-9d27-4c1d-9ead-ced177332d88?from=github-all) |
 | **Fanshawe Student Union** | Esports Caster/​On-Air Talent, Intern | London, ON | Winter 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/8c075723-6ec6-4149-aa0e-5701fdc22802?from=github-all) |
 | **EXP** | Field Technician, Co-op | Kingston, ON | Spring 2027<br><sub>4 or 8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/e481a0b3-19b9-41a8-82f4-87a1a6c4280d?from=github-all) |
@@ -1052,8 +1051,9 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Canadian Solar** | Data Engineering, Intern | Kitchener, ON<br><sub>Hybrid</sub> | — | Nov 18 | [Apply ↗](https://coawp.com/go/8e49a22b-6732-4b10-86e1-d9eae2e3fcbd?from=github-all) |
 | ↳ | Technical Writer, Intern | Kitchener, ON<br><sub>Hybrid</sub> | — | Nov 18 | [Apply ↗](https://coawp.com/go/233297da-818d-49af-bbeb-b889746d1131?from=github-all) |
 | **Capital Power** | Engineer – Rotating Equipment, Co-op | Edmonton, AB | — | Nov 18 | [Apply ↗](https://coawp.com/go/c88755f5-56f6-422a-a698-cb057341ca1d?from=github-all) |
+| ↳ | Engineering – Industrial Controls, Intern | Edmonton, AB | — | Nov 18 | [Apply ↗](https://coawp.com/go/995c59e1-01d4-4e56-b19a-4101dc47fa2b?from=github-all) |
 
-**[View 622 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 620 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
