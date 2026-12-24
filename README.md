@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,933 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,934 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -28,14 +28,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 372 | 35 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 526 | 59 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 518 | 53 |
-| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 249 | 24 |
+| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 250 | 24 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 144 | 14 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,055 of 1,933</sub>
+<sub>The newest 1,055 of 1,934</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -998,7 +998,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Gerdau** | Electrical Engineer, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/1df635a2-5157-44eb-b2f7-e0dc38b28d9c?from=github-all) |
 | ↳ | Electrical Engineer, Co-op | Selkirk, MB | 8 months | Dec 2 | [Apply ↗](https://coawp.com/go/c8ce9522-da40-43d2-aa71-b612536437c0?from=github-all) |
 
-**[View 878 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 879 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
