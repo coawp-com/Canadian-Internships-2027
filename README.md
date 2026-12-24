@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winte
 
 ## New this week
 
-<sub>The newest 6 of 279 added in the past 7 days</sub>
+<sub>The newest 6 of 282 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | AI Agent Developer and Sales Enablement, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>13 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/c60d865d-e87e-461d-8743-1e391aa2897d?from=github-all) |
+| ↳ | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-all) |
+| ↳ | Engineering Data Analytics, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/ace094ce-7cca-4937-a984-fc28b094394f?from=github-all) |
 | **Techo-Bloc** | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87ca0ae6-39a0-4c6e-89ed-b6860ebb5756?from=github-all) |
 | ↳ | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-all)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-all) |
-| ↳ | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/858496cb-6969-47f4-bace-cc715cd83f56?from=github-all) |
-| ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter, Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/dee5be05-463a-4846-a286-2edece6efae7?from=github-all) |
-| ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4607983a-f1a6-4293-b217-bb312cd5352c?from=github-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 373 | 42 |
+| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 373 | 45 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 527 | 82 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 518 | 82 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 249 | 32 |
@@ -35,10 +35,13 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 ## All roles
 
-<sub>The newest 1,054 of 1,938</sub>
+<sub>The newest 1,053 of 1,938</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | AI Agent Developer and Sales Enablement, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>13 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/c60d865d-e87e-461d-8743-1e391aa2897d?from=github-all) |
+| ↳ | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-all) |
+| ↳ | Engineering Data Analytics, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/ace094ce-7cca-4937-a984-fc28b094394f?from=github-all) |
 | **Techo-Bloc** | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87ca0ae6-39a0-4c6e-89ed-b6860ebb5756?from=github-all) |
 | ↳ | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-all)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-all) |
 | ↳ | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/858496cb-6969-47f4-bace-cc715cd83f56?from=github-all) |
@@ -991,12 +994,8 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Aecon** | Finance, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 18 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/61c58fe3-095a-4629-b386-83499c6ca18d?from=github-all) |
 | **Apex Industries** | CMM Operator/​General Inspector, Intern | Moncton, NB | — | Dec 2 | [Apply ↗](https://coawp.com/go/c81b2937-dad0-4688-acd1-8569f8bb98ea?from=github-all) |
 | **Canadian Tire** | Business Analyst, Intern | Mississauga, ON | Winter 2027<br><sub>12 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6195f2b4-0d0f-40f0-95ed-98d9575160bb?from=github-all) |
-| **Capital One** | Financial Analyst, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/1eaff510-ce6b-47cc-8550-0f20522bd072?from=github-all) |
-| **Celestica** | Corporate Sustainability, Intern | Toronto, ON | 16 months | Dec 2 | [Apply ↗](https://coawp.com/go/e7395098-1cfe-4d63-91a1-1acbe4bba3d3?from=github-all) |
-| **City of Windsor** | Student Lottery Program, Intern | Windsor, ON | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/1db1283b-5203-4ce4-9464-24e74a6dfdaa?from=github-all) |
-| **Gerdau** | Electrical Engineer, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/1df635a2-5157-44eb-b2f7-e0dc38b28d9c?from=github-all) |
 
-**[View 884 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 885 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
