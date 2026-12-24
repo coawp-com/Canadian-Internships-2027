@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,934 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,932 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -29,13 +29,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 526 | 60 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 518 | 53 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 250 | 24 |
-| [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 144 | 14 |
+| [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 142 | 14 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,055 of 1,934</sub>
+<sub>The newest 1,053 of 1,932</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -206,7 +206,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Town of Milton** | Operations – Horticulture, Intern | Milton, ON | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/6f032438-4eaa-4c00-b4cb-822fdf68ec6c?from=github-all) |
 | ↳ | Operations – Parks, Intern | Milton, ON | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/7a27bc71-ff8d-4e8d-b7a1-9a2e0b8418cf?from=github-all) |
 | **Trans Mountain** | Pacific Link, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/c17277af-7a95-4488-99fe-f4c0c7cc6cf6?from=github-all) |
-| **Walmart** | Retail Pharmacy, Student | [Toronto, ON](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-all)<br>[Ontario](https://coawp.com/go/975a0f1c-cc72-4f19-8b30-ca0ff51d1d0e?from=github-all)<br>[Canada](https://coawp.com/go/2d0c6239-6cb5-4255-8728-ad2cc80ef9bd?from=github-all)<br>[Oshawa, ON](https://coawp.com/go/cdf6b327-7874-492c-b5e7-154cd40e6409?from=github-all)<br><sub>[+13 more postings](https://coawp.com/?near=6167865&radius=country&company=walmart&q=%22Retail%20Pharmacy%2C%20Student%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | — | Dec 20 | [Apply ↗](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-all) |
+| **Walmart** | Retail Pharmacy, Student | [Toronto, ON](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-all)<br>[Ontario](https://coawp.com/go/975a0f1c-cc72-4f19-8b30-ca0ff51d1d0e?from=github-all)<br>[Canada](https://coawp.com/go/2d0c6239-6cb5-4255-8728-ad2cc80ef9bd?from=github-all)<br>[Oshawa, ON](https://coawp.com/go/cdf6b327-7874-492c-b5e7-154cd40e6409?from=github-all)<br><sub>[+12 more postings](https://coawp.com/?near=6167865&radius=country&company=walmart&q=%22Retail%20Pharmacy%2C%20Student%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | — | Dec 20 | [Apply ↗](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-all) |
 | **WSP** | Environmental Engineering, Co-op | Alberta | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/8b632fc7-1129-4a5c-be7d-bd35e2977a75?from=github-all) |
 | **Acuity Brands** | Hardware Development, Intern | Brossard, QC | — | Dec 19 | [Apply ↗](https://coawp.com/go/a2ec40f0-f0e7-4c09-be22-0f554184464a?from=github-all) |
 | **Celestica** | Aerospace and Defense Engineering Associate, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>16 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/cbe76743-eaa4-4e27-b73a-5a8186e8c2b2?from=github-all) |
@@ -849,7 +849,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Quality Assurance (Aerospace), Co-op | Stratford, ON | Summer 2027<br><sub>16 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/6cdb980c-06b8-499e-9ed0-91249ddbae53?from=github-all) |
 | **Tenaris** | Program, Intern | Camrose, AB | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/0f202b30-0581-43c1-b54c-b474f244fd73?from=github-all) |
 | ↳ | Student Program, Intern | Sault Ste. Marie, ON | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/3ab4293d-2f26-493d-a12a-1338579811cf?from=github-all) |
-| **Walmart** | Pharmacy, Intern | [Canada](https://coawp.com/go/3c888f9f-9756-40b2-9063-9c58c96fd355?from=github-all)<br>[Saskatoon, SK](https://coawp.com/go/315f25dc-81eb-4e88-a1aa-2e55de2d730e?from=github-all)<br>[Moncton, NB](https://coawp.com/go/bf1f339e-e161-46c1-9c9b-0fccd461ef7d?from=github-all)<br>[Windsor, ON](https://coawp.com/go/2228684c-2872-4097-8130-790b04b1f52c?from=github-all)<br><sub>[+3 more postings](https://coawp.com/?near=6167865&radius=country&company=walmart&q=%22Pharmacy%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | — | Dec 8 | [Apply ↗](https://coawp.com/go/3c888f9f-9756-40b2-9063-9c58c96fd355?from=github-all) |
+| **Walmart** | Pharmacy, Intern | [Canada](https://coawp.com/go/3c888f9f-9756-40b2-9063-9c58c96fd355?from=github-all)<br>[Saskatoon, SK](https://coawp.com/go/315f25dc-81eb-4e88-a1aa-2e55de2d730e?from=github-all)<br>[Moncton, NB](https://coawp.com/go/bf1f339e-e161-46c1-9c9b-0fccd461ef7d?from=github-all)<br>[Windsor, ON](https://coawp.com/go/2228684c-2872-4097-8130-790b04b1f52c?from=github-all)<br><sub>[+2 more postings](https://coawp.com/?near=6167865&radius=country&company=walmart&q=%22Pharmacy%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | — | Dec 8 | [Apply ↗](https://coawp.com/go/3c888f9f-9756-40b2-9063-9c58c96fd355?from=github-all) |
 | **Wolverine Freight System** | Licensed Mechanic, Intern | Windsor, ON | — | Dec 8 | [Apply ↗](https://coawp.com/go/2a4cacc0-c1ef-44b5-ab33-bcb1e17d46d0?from=github-all) |
 | ↳ | Maintenance Administrator, Intern | Windsor, ON | — | Dec 8 | [Apply ↗](https://coawp.com/go/81ba48df-74ff-4154-b998-6549c79e9edb?from=github-all) |
 | **Nokia** | Technical Documentation Writer, Intern | Canada<br><sub>Remote</sub> | Summer 2027<br><sub>2 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/0c040d39-b034-423f-9ff2-f3bac85762a9?from=github-all) |
