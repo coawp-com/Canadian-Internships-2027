@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,905 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,904 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -35,7 +35,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 ## All roles
 
-<sub>The newest 1,052 of 1,905</sub>
+<sub>The newest 1,051 of 1,904</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -976,7 +976,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Wellington-Altus** | Associate, Intern | Markham, ON | 4 months | Dec 4 | [Apply ↗](https://coawp.com/go/0f817c8a-f70d-4552-8f77-477b6a4e6817?from=github-all) |
 | **Howmet Aerospace** | Engineering, Intern | Laval, QC | — | Dec 4 | [Apply ↗](https://coawp.com/go/8ab6a161-0b6a-4b87-a982-e12b38170255?from=github-all) |
 | ↳ | Continuous Improvement, Intern | Laval, QC | — | Dec 4 | [Apply ↗](https://coawp.com/go/62bd2938-27e3-4e88-bcb1-151b8c52cefb?from=github-all) |
-| **Staples** | Unpaid, Intern | [Gatineau, QC](https://coawp.com/go/48bd3d48-5207-4a59-8114-56bc0a1fd593?from=github-all)<br>[Saint-Laurent, QC](https://coawp.com/go/a8add19b-dbbd-4ad6-be75-b5ed503f86ed?from=github-all)<br>[Montréal, QC](https://coawp.com/go/7962a0fa-a128-428b-9230-8226fc8af1ff?from=github-all) | — | Dec 4 | [Apply ↗](https://coawp.com/go/48bd3d48-5207-4a59-8114-56bc0a1fd593?from=github-all) |
 | **AECOM** | Transportation Engineering, Intern | Winnipeg, MB<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 or 6 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/22821e3e-4f1a-48dc-8f45-d6bacc0f1a25?from=github-all) |
 | **BDO Canada** | Administration, Co-op | Brandon, MB | Winter 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/0fa7a3c4-7c83-49a4-b586-f587de637e97?from=github-all) |
 | **Canfor** | Finance Analyst, Co-op | Vancouver, BC | — | Dec 3 | [Apply ↗](https://coawp.com/go/4c9a6639-f859-430e-8b39-edc156e9f5a0?from=github-all) |
@@ -991,6 +990,8 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Hitachi** | Electro-Mechanical Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter, Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/60015b75-3eaa-4e10-997c-16253bc681f3?from=github-all) |
 | **Kawartha Dairy** | Consumer Care, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/aa340f59-129a-4011-abaf-d7588ae1bc56?from=github-all) |
 | ↳ | Finance, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/8dde5df7-d18f-4f62-99d8-fbb28c7180df?from=github-all) |
+| ↳ | Health and Safety, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/176a10f3-669b-43e9-9ecf-0c44e46b8a51?from=github-all) |
+| ↳ | Inventory Control and Deployment, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/23e81011-b09e-4a0a-8ac3-14cc6e1a0ee7?from=github-all) |
 
 **[View 853 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
