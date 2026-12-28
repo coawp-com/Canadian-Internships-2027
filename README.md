@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winte
 
 ## New this week
 
-<sub>The newest 5 of 236 added in the past 7 days</sub>
+<sub>The newest 5 of 237 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Planning Associate, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/c97d450f-3b2c-4bad-ac26-b20053e9b0ea?from=github-all) |
 | **Aecon** | Assistant Coordinator – Risk Management, Co-op | Montréal, QC | — | Dec 25 | [Apply ↗](https://coawp.com/go/e864ad78-1412-4eb7-b239-d76ec2c0cf22?from=github-all) |
 | **Celestica** | Material Pricing and Product Data, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/00c54ca1-b25e-4fa9-8948-1131c076d531?from=github-all) |
 | ↳ | Process and Applications – SCM, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/e427ca66-eac7-4e69-a865-ea0d06d4bee2?from=github-all) |
 | **Aecon** | Construction Coordinator, Co-op | Toronto, ON | — | Dec 24 | [Apply ↗](https://coawp.com/go/0fb99cc9-1079-40b0-a578-744fb89e4cb1?from=github-all) |
-| **FPInnovations** | Silviculture, Intern<br><sub>Requires French</sub> | Québec, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/f7c86100-7058-4cc9-93cb-3ace0abe50c1?from=github-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 364 | 46 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 548 | 61 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 493 | 69 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 493 | 70 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 261 | 40 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 127 | 12 |
 
@@ -39,6 +39,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Planning Associate, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/c97d450f-3b2c-4bad-ac26-b20053e9b0ea?from=github-all) |
 | **Aecon** | Assistant Coordinator – Risk Management, Co-op | Montréal, QC | — | Dec 25 | [Apply ↗](https://coawp.com/go/e864ad78-1412-4eb7-b239-d76ec2c0cf22?from=github-all) |
 | **Celestica** | Material Pricing and Product Data, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/00c54ca1-b25e-4fa9-8948-1131c076d531?from=github-all) |
 | ↳ | Process and Applications – SCM, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/e427ca66-eac7-4e69-a865-ea0d06d4bee2?from=github-all) |
@@ -991,7 +992,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Kawartha Dairy** | Consumer Care, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/aa340f59-129a-4011-abaf-d7588ae1bc56?from=github-all) |
 | ↳ | Finance, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/8dde5df7-d18f-4f62-99d8-fbb28c7180df?from=github-all) |
 | ↳ | Health and Safety, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/176a10f3-669b-43e9-9ecf-0c44e46b8a51?from=github-all) |
-| ↳ | Inventory Control and Deployment, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/23e81011-b09e-4a0a-8ac3-14cc6e1a0ee7?from=github-all) |
 
 **[View 853 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
