@@ -2,21 +2,21 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,930 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,931 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 163 added in the past 7 days</sub>
+<sub>The newest 5 of 164 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-all) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Calgary, AB | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/f733dd6c-9e8b-4b32-9d16-18d4fff77555?from=github-all) |
 | **BASF** | Canola Breeding Summer Associate | Regina, SK | Summer 2027<br><sub>4 or 6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-all) |
 | **Celestica** | Planning Associate, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/c97d450f-3b2c-4bad-ac26-b20053e9b0ea?from=github-all) |
 | **Aecon** | Assistant Coordinator – Risk Management, Co-op | Montréal, QC | — | Dec 25 | [Apply ↗](https://coawp.com/go/e864ad78-1412-4eb7-b239-d76ec2c0cf22?from=github-all) |
-| **Celestica** | Material Pricing and Product Data, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/00c54ca1-b25e-4fa9-8948-1131c076d531?from=github-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -28,17 +28,18 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 364 | 31 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 550 | 46 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 506 | 52 |
-| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 273 | 23 |
+| [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 274 | 24 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 126 | 7 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,051 of 1,930</sub>
+<sub>The newest 1,052 of 1,931</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Coalition** | Actuarial Analyst, Intern | Canada | — | Dec 28 | [Apply ↗](https://coawp.com/go/49055c08-cd4b-4dcd-b87d-842330c66a94?from=github-all) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Calgary, AB | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/f733dd6c-9e8b-4b32-9d16-18d4fff77555?from=github-all) |
 | **BASF** | Canola Breeding Summer Associate | [Regina, SK](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-all)<br>[Saskatoon, SK](https://coawp.com/go/a0105343-0521-4978-b27b-1cc29903e34a?from=github-all) | Summer 2027<br><sub>4 or 6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-all) |
 | **Celestica** | Planning Associate, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/c97d450f-3b2c-4bad-ac26-b20053e9b0ea?from=github-all) |
