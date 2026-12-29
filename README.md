@@ -2,21 +2,21 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,946 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,950 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 96 added in the past 7 days</sub>
+<sub>The newest 5 of 100 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-all) |
+| **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-all) |
+| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c1abf9f0-2d48-4654-b359-53915996f1bc?from=github-all) |
+| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/22922ae0-989d-461a-987d-91bf0bb525f7?from=github-all) |
 | **County of Grey** | Archival Assistant, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/c969ac5f-379a-4092-bc48-f2a97112a07a?from=github-all) |
-| ↳ | Collections Assistant, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/e0c26c14-0c59-4570-accc-74890437256f?from=github-all) |
-| ↳ | Human Resources, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/1dd09a38-0be3-4ec8-bb20-b6206fe2115a?from=github-all) |
-| ↳ | Kids Camp Assistant, Student | Owen Sound, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/d0464e49-6deb-4ef5-9af2-7c2d0d77552c?from=github-all) |
-| ↳ | Museum Assistant, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/3b693887-27e9-4678-9652-79bafa5a5fda?from=github-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -27,18 +27,22 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 362 | 18 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 554 | 19 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 512 | 37 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 515 | 40 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 274 | 11 |
-| [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 129 | 4 |
+| [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 130 | 5 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,055 of 1,946</sub>
+<sub>The newest 1,055 of 1,950</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-all) |
+| **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-all) |
+| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c1abf9f0-2d48-4654-b359-53915996f1bc?from=github-all) |
+| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/22922ae0-989d-461a-987d-91bf0bb525f7?from=github-all) |
 | **County of Grey** | Archival Assistant, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/c969ac5f-379a-4092-bc48-f2a97112a07a?from=github-all) |
 | ↳ | Collections Assistant, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/e0c26c14-0c59-4570-accc-74890437256f?from=github-all) |
 | ↳ | Human Resources, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/1dd09a38-0be3-4ec8-bb20-b6206fe2115a?from=github-all) |
@@ -987,12 +991,8 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Cargill** | Crop Inputs, Intern | Dauphin, MB | Summer 2027<br><sub>4 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/9e1662be-f31e-47bb-8971-30b301d9ac0d?from=github-all) |
 | **Cboe** | Data Analyst – Equities Execution Consulting, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/2e93ef89-5e13-49d7-b6f8-a2cfc5ed557b?from=github-all) |
 | **Cenovus** | Conventional Asset Development, Intern | Calgary, AB | Summer 2027<br><sub>8 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/d9482e9d-bf95-49cc-abd5-f291fb5b519b?from=github-all) |
-| **Hitachi** | Production Planner, Intern | Stoney Creek, ON | Winter 2027<br><sub>5 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/59b66f4c-274e-4890-a86c-6bfe50cc878f?from=github-all) |
-| **Nutrien** | Mechanical Engineer – Nitrogen Plant, Co-op | Alberta | Summer 2027<br><sub>8 or 12 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/e8e78bd6-75f6-4a37-8c3f-a4dbb79f4084?from=github-all) |
-| **Ontario Energy Board** | Communications, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/9aed2b77-52fe-49fc-9ae9-60991315ac2a?from=github-all) |
-| ↳ | Engagement, Co-op | Toronto, ON | — | Dec 6 | [Apply ↗](https://coawp.com/go/732ccea2-819b-4ef7-9351-12e379dbbb08?from=github-all) |
 
-**[View 891 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 895 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
