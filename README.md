@@ -2,21 +2,21 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,964 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **1,966 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 118 added in the past 7 days</sub>
+<sub>The newest 5 of 120 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Turner & Townsend** | Digital, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/f7046b67-906d-4b2a-a8d5-20160fff1e1c?from=github-all) |
+| **Eagle Wireless** | Program, Intern | Richmond, BC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c20bb564-cf1c-40f7-867b-fc9a30ddc4e2?from=github-all) |
 | **Movati Athletic** | Club Placement – Performance Coaching, Intern | Windsor, ON | — | Dec 29 | [Apply ↗](https://coawp.com/go/526716b8-a45b-4cb7-a2c5-0bb8de3a3735?from=github-all) |
 | **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-all) |
 | **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-all) |
-| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c1abf9f0-2d48-4654-b359-53915996f1bc?from=github-all) |
-| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/22922ae0-989d-461a-987d-91bf0bb525f7?from=github-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 368 | 24 |
-| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 554 | 19 |
+| [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 369 | 25 |
+| [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 555 | 20 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 517 | 45 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 276 | 13 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 133 | 8 |
@@ -35,10 +35,12 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 ## All roles
 
-<sub>The newest 1,060 of 1,964</sub>
+<sub>The newest 1,060 of 1,966</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Turner & Townsend** | Digital, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/f7046b67-906d-4b2a-a8d5-20160fff1e1c?from=github-all) |
+| **Eagle Wireless** | Program, Intern | Richmond, BC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c20bb564-cf1c-40f7-867b-fc9a30ddc4e2?from=github-all) |
 | **Movati Athletic** | Club Placement – Performance Coaching, Intern | [Windsor, ON](https://coawp.com/go/526716b8-a45b-4cb7-a2c5-0bb8de3a3735?from=github-all)<br>[Edmonton, AB](https://coawp.com/go/9f4e2ca6-7f64-4bc1-a5b5-3d87f597520c?from=github-all)<br>[Orléans, ON](https://coawp.com/go/05420fcf-8e7b-4cfc-8d4a-0c70f45f2f39?from=github-all)<br>[Ottawa, ON](https://coawp.com/go/def04ad6-ebae-418b-9658-477034fabee1?from=github-all)<br><sub>[+4 more postings](https://coawp.com/?near=6167865&radius=country&company=movati-athletic&q=%22Club%20Placement%20%E2%80%93%20Performance%20Coaching%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/526716b8-a45b-4cb7-a2c5-0bb8de3a3735?from=github-all) |
 | **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-all) |
 | **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-all) |
@@ -987,10 +989,8 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **Validus Risk Management** | Macro Strategies, Co-op | Toronto, ON | Winter 2027<br><sub>5 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/0207cc5e-6b1d-45ae-9717-66086a42f34d?from=github-all) |
 | **Vive Crop Protection** | Customer Service Assistant, Intern | Canada<br><sub>Remote</sub> | Winter 2027<br><sub>5 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/7e47924f-0d40-4e4c-9c84-204e1dcd9829?from=github-all) |
 | ↳ | Marketing & Communications Assistant, Intern | Mississauga, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/47bc0cef-9b6d-4f4a-80ca-78efe318dccb?from=github-all) |
-| **EllisDon** | Part-Time Administrative, Student | Victoria, BC | 4 months | Dec 7 | [Apply ↗](https://coawp.com/go/5d28fae4-85c5-4a5c-b4eb-821db00a2492?from=github-all) |
-| **Stantec** | Mechanical Engineering, Co-op | Toronto, ON<br>Markham, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/f436c20e-80aa-4603-b679-095c924bb4d3?from=github-all) |
 
-**[View 904 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 906 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
