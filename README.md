@@ -2,13 +2,13 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **2,053 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **2,051 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 7 of 140 added in the past 7 days</sub>
+<sub>The newest 7 of 138 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 395 | 33 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 564 | 16 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 540 | 42 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 538 | 40 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 306 | 35 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 131 | 7 |
 
@@ -35,7 +35,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 ## All roles
 
-<sub>The newest 1,067 of 2,053</sub>
+<sub>The newest 1,067 of 2,051</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -45,8 +45,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | **RPM International** | Construction Program, Intern | [Québec, QC](https://coawp.com/go/1d328bdc-ab6e-4198-b75c-e6e69f0bf846?from=github-all)<br>[Laval, QC](https://coawp.com/go/d4d84e87-b83f-4c1e-87a6-bf00921b11a5?from=github-all)<br>[Vaughan, ON](https://coawp.com/go/d7ebfcbe-4e69-4ce0-aefb-e75cff070859?from=github-all) | — | Dec 29 | [Apply ↗](https://coawp.com/go/1d328bdc-ab6e-4198-b75c-e6e69f0bf846?from=github-all) |
 | **Fleetway** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/4927b3f1-44b6-43bd-a558-a109d98974db?from=github-all) |
 | **J.D. Irving** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/aa0644f9-6e26-4322-b020-f3b06ceb02e9?from=github-all) |
-| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/ce255b32-c310-4a41-94ee-a514fdef6f06?from=github-all) |
-| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/2ada487a-8ff8-4a28-bfea-de88dab2cb97?from=github-all) |
 | **Turner & Townsend** | Digital, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/f7046b67-906d-4b2a-a8d5-20160fff1e1c?from=github-all) |
 | **Eagle Wireless** | Program, Intern | Richmond, BC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c20bb564-cf1c-40f7-867b-fc9a30ddc4e2?from=github-all) |
 | **Movati Athletic** | Club Placement – Performance Coaching, Intern | [Windsor, ON](https://coawp.com/go/526716b8-a45b-4cb7-a2c5-0bb8de3a3735?from=github-all)<br>[Edmonton, AB](https://coawp.com/go/9f4e2ca6-7f64-4bc1-a5b5-3d87f597520c?from=github-all)<br>[Orléans, ON](https://coawp.com/go/05420fcf-8e7b-4cfc-8d4a-0c70f45f2f39?from=github-all)<br>[Ottawa, ON](https://coawp.com/go/def04ad6-ebae-418b-9658-477034fabee1?from=github-all)<br><sub>[+4 more postings](https://coawp.com/?near=6167865&radius=country&company=movati-athletic&q=%22Club%20Placement%20%E2%80%93%20Performance%20Coaching%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/526716b8-a45b-4cb7-a2c5-0bb8de3a3735?from=github-all) |
@@ -977,8 +975,10 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Analyst – Investigations & Disputes, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/5f564ae3-b0ed-4a33-ba82-20fc92fa197d?from=github-all) |
 | ↳ | Analyst – Investment Projects, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/1e854a17-479a-42cf-b0ce-220c6fbb00a4?from=github-all) |
 | ↳ | Analyst – Litigation Consulting, Intern<br><sub>Requires French</sub> | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/3c451156-0579-43c9-996b-8e9003ef1051?from=github-all) |
+| ↳ | Analyst – Software Engineering Innovation CoE, Intern | Toronto, ON | — | Dec 9 | [Apply ↗](https://coawp.com/go/80373c49-77aa-477c-af34-69d5a32b4b96?from=github-all) |
+| ↳ | Analyst – Valuation & Modeling, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/d7afc1d1-1d35-4b9b-a742-be3a12a0b26f?from=github-all) |
 
-**[View 986 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 984 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
