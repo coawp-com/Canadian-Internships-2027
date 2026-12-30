@@ -2,7 +2,7 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **2,051 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **2,050 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -29,13 +29,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 563 | 15 |
 | [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 539 | 40 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 306 | 34 |
-| [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 133 | 7 |
+| [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 132 | 7 |
 
 For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,067 of 2,051</sub>
+<sub>The newest 1,067 of 2,050</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -286,7 +286,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | EN Verifier, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/dc97b94c-3580-42a0-804e-cc8a66f958ef?from=github-all) |
 | ↳ | Corporate Services, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/ea565ee1-ff57-4390-93b4-23b9d03ada8d?from=github-all) |
 | **Wolf Midstream** | Integrity Engineer – Pipeline, Intern | Fort Saskatchewan, AB | Summer 2027<br><sub>8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/abe88bc8-5f7b-4f82-8c8e-005ef972e882?from=github-all) |
-| **Saskatchewan Health Authority** | Student | Yorkton, SK | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/8cf6c7f0-9e1a-4823-9bff-16c5db854776?from=github-all) |
 | **Eldorado Gold Quebec** | Civil Engineering – Construction and Projects, Intern | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/6982172e-608f-402e-a86d-25bb240d34b4?from=github-all) |
 | ↳ | Communications, Intern<br><sub>Requires French</sub> | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/4dc6ba65-3613-46cb-a2b8-4fb9662eea8f?from=github-all) |
 | ↳ | Environment, Intern | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/17a10cea-9168-4543-8dee-76f5eae7c7e2?from=github-all) |
@@ -977,8 +976,9 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Analyst – Investment Projects, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/1e854a17-479a-42cf-b0ce-220c6fbb00a4?from=github-all) |
 | ↳ | Analyst – Litigation Consulting, Intern<br><sub>Requires French</sub> | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/3c451156-0579-43c9-996b-8e9003ef1051?from=github-all) |
 | ↳ | Analyst – Software Engineering Innovation CoE, Intern | Toronto, ON | — | Dec 9 | [Apply ↗](https://coawp.com/go/80373c49-77aa-477c-af34-69d5a32b4b96?from=github-all) |
+| ↳ | Analyst – Valuation & Modeling, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/d7afc1d1-1d35-4b9b-a742-be3a12a0b26f?from=github-all) |
 
-**[View 984 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
+**[View 983 more on coawp.com →](https://coawp.com/?near=6167865&radius=country&utm_source=github&utm_medium=readme&utm_campaign=all)**
 
 <p align="right"><sub><a href="#canadian-internships-2027">Back to top</a></sub></p>
 
