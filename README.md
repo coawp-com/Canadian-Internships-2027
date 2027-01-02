@@ -2,13 +2,13 @@
 
 # Canadian Internships 2027
 
-Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **2,095 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Winter 2027 internships, co-ops and student jobs in Canada, in every field. **2,096 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 173 added in the past 7 days</sub>
+<sub>The newest 5 of 174 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 399 | 38 |
 | [Engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 571 | 25 |
-| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 556 | 54 |
+| [Business](https://github.com/coawp-com/Canadian-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 557 | 55 |
 | [Finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 316 | 41 |
 | [Science & Health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027) | Science, research and healthcare | 134 | 7 |
 
@@ -35,7 +35,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 
 ## All roles
 
-<sub>The newest 1,068 of 2,095</sub>
+<sub>The newest 1,069 of 2,096</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -115,6 +115,7 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Market Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/99e5ccfb-f888-48c6-b5d0-b7a6680e0864?from=github-all) |
 | ↳ | Marketing Coordinator, Co-op | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/859ec182-c6a8-48c7-8107-e37b5e810723?from=github-all) |
 | ↳ | Portfolio Management Agent, Co-op | [Montréal, QC](https://coawp.com/go/168c117f-9748-4a7f-8090-a7524ab4430a?from=github-all)<br>[Brossard, QC](https://coawp.com/go/30525757-d477-4023-83e9-65d73ad5a8ca?from=github-all) | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/168c117f-9748-4a7f-8090-a7524ab4430a?from=github-all) |
+| ↳ | Private Wealth Administrative Assistant, Co-op | [Canada](https://coawp.com/go/81f3e98b-8ce3-4943-85fc-aca5c64e1328?from=github-all)<br>[Winnipeg, MB](https://coawp.com/go/1cd8cebf-53e8-4aa5-a10f-8a0938d70deb?from=github-all)<br>[Edmonton, AB](https://coawp.com/go/3009aae1-2822-4f1a-9cbe-b27b3b08e2c7?from=github-all)<br>[Oakville, ON](https://coawp.com/go/85c6628e-3655-4b02-bccd-451a5c52785a?from=github-all)<br><sub>[+4 more postings](https://coawp.com/?near=6167865&radius=country&company=bmo&q=%22Private%20Wealth%20Administrative%20Assistant%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/81f3e98b-8ce3-4943-85fc-aca5c64e1328?from=github-all) |
 | ↳ | Private Wealth Administrative Assistant, Co-op | [Regina, SK](https://coawp.com/go/f7d0a702-bd9f-4fb6-9d1c-b775d2e1d29b?from=github-all)<br>[Kelowna, BC](https://coawp.com/go/2c8ca636-51bc-4e4a-b038-76cf52c6eacd?from=github-all)<br>[Calgary, AB](https://coawp.com/go/eee73333-2db8-44de-973e-6a7f34c00888?from=github-all) | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/f7d0a702-bd9f-4fb6-9d1c-b775d2e1d29b?from=github-all) |
 | ↳ | Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c512ad37-f0c8-4f47-b6c2-fe2bffecbc69?from=github-all) |
 | ↳ | Risk Governance and Controls Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6454759c-a6d6-4193-a4e0-ada417750946?from=github-all) |
@@ -173,7 +174,6 @@ For roles in the US, see [US Internships 2027](https://github.com/coawp-com/US-I
 | ↳ | Junior Mainframe Developer, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f08eb90e-766c-4b6d-a277-2b8e5567b17a?from=github-all) |
 | ↳ | Junior Software Developer, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/36cfef88-c7f5-49e6-8cc5-55fc6035222a?from=github-all) |
 | ↳ | Personal Banking Associate, Co-op | [Toronto, ON](https://coawp.com/go/00805a80-8ae7-491d-8596-aaa798c081bf?from=github-all)<br>[Edmonton, AB](https://coawp.com/go/2cb33e5e-7889-4c64-bf30-95cfe23fe724?from=github-all)<br>[Halifax, NS](https://coawp.com/go/7beab138-8c0d-4ce3-afa6-dfae8aacb80d?from=github-all)<br>[Vancouver, BC](https://coawp.com/go/a14df0a9-e87c-4f8c-86fe-bf30a0c9e415?from=github-all)<br><sub>[+4 more postings](https://coawp.com/?near=6167865&radius=country&company=bmo&q=%22Personal%20Banking%20Associate%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/00805a80-8ae7-491d-8596-aaa798c081bf?from=github-all) |
-| ↳ | Private Wealth Administrative Assistant, Co-op | [Winnipeg, MB](https://coawp.com/go/1cd8cebf-53e8-4aa5-a10f-8a0938d70deb?from=github-all)<br>[Edmonton, AB](https://coawp.com/go/3009aae1-2822-4f1a-9cbe-b27b3b08e2c7?from=github-all)<br>[Oakville, ON](https://coawp.com/go/85c6628e-3655-4b02-bccd-451a5c52785a?from=github-all)<br>[Kamloops, BC](https://coawp.com/go/bbdb6d43-eb22-4fc3-9755-d1db1eb5f06a?from=github-all)<br><sub>[+3 more postings](https://coawp.com/?near=6167865&radius=country&company=bmo&q=%22Private%20Wealth%20Administrative%20Assistant%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=all)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/1cd8cebf-53e8-4aa5-a10f-8a0938d70deb?from=github-all) |
 | ↳ | Process Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/e84f5f3f-e8ca-4f05-b30b-1b7610674496?from=github-all) |
 | ↳ | Product and Strategy, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/5ba7058a-e877-40db-ab1f-01634c3e29a3?from=github-all) |
 | ↳ | Product Associate, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/6ae291b8-e8f3-484f-a286-2eb9f1c5ac0b?from=github-all) |
